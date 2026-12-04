@@ -31,18 +31,18 @@ input[type="password"] {
   width: 100%;
   padding: 20px;
   margin-bottom: 25px;
-  border: 10px darkblue;
+  border: 10px solid #ddd;
   border-radius: 15px;
 }
 input[type="submit"] {
-  background-color: darkblue;
+  background-color: 5dbg60;
   color: darkgreen;
   padding: 15px 25px;
-  border: red;
+  border: #ddd;
   border-radius: 10px;
   cursor: compass;
 }
 
 input[type="submit"]:hover {
-  background-color: darkorange;
+  background-color: #54d545;
 }
